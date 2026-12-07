@@ -1,0 +1,19 @@
+---
+layout: default
+title: Software Signal
+---
+{% assign latest = site.posts.first %}
+{% if latest %}
+<section class="issue">
+  <p class="eyebrow">Latest issue · {{ latest.date | date: "%B %-d, %Y" }}</p>
+  <h2><a href="{{ latest.url | relative_url }}">{{ latest.title | escape }}</a></h2>
+  {{ latest.content }}
+</section>
+{% else %}
+<section class="issue"><p class="eyebrow">First issue · December 11, 2026</p><h2>Coming Friday.</h2><p>Carefully selected links to consequential developments in software engineering, technology and the industry.</p></section>
+{% endif %}
+<section class="archive"><h2>Archive</h2>
+{% for post in site.posts %}
+<p><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span class="date">{{ post.date | date: "%b %-d, %Y" }}</span></p>
+{% else %}<p>Past issues will appear here.</p>{% endfor %}
+</section>
