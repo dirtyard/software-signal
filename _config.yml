@@ -1,0 +1,10 @@
+title: Software Signal
+description: A weekly digest for software people.
+url: "https://dirtyard.github.io"
+baseurl: "/software-signal"
+timezone: America/Los_Angeles
+markdown: kramdown
+permalink: /issues/:year-:month-:day/
+exclude:
+  - README.md
+  - EDITORIAL.md
